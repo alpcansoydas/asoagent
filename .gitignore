@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# asoagent local output (reports/ranking snapshots) — keep the folders, ignore contents
+data/reports/*
+data/snapshots/*
+!data/reports/.gitkeep
+!data/snapshots/.gitkeep
